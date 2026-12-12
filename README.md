@@ -83,6 +83,6 @@ Thank you for banking with us. Goodbye!
 ```
 
 ## Author
-- Name: <your name>
+- Name: AADHI
 - Program: AI/ML, Rajalakshmi Engineering College
-- GitHub: <your GitHub link>
+- GitHub: https://github.com/Aadhi-272007/BANKING_APPLICATION
