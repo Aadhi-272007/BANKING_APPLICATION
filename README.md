@@ -84,5 +84,4 @@ Thank you for banking with us. Goodbye!
 
 ## Author
 - Name: AADHI
-- Program: AI/ML, Rajalakshmi Engineering College
 - GitHub: https://github.com/Aadhi-272007/BANKING_APPLICATION
